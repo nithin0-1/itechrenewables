@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects & Gallery | iTech Solars</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { 'primary-green': '#115e59', 'secondary-blue': '#0f172a', 'accent-green': '#10b981' } } } }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="antialiased bg-slate-50">
+
+<header class="fixed w-full top-0 z-50 bg-secondary-blue/90 backdrop-blur-md h-20 flex justify-between items-center px-8">
+    <a href="index.html" class="flex items-center">
+        <img src="images/logo.png" alt="I Tech Renewables" class="h-12 w-auto">
+    </a>
+    <nav class="hidden md:flex space-x-8">
+        <a href="index.html" class="text-white hover:text-accent-green font-medium">Home</a>
+        <a href="projects_and_gallery.html" class="text-accent-green font-medium">Projects</a>
+    </nav>
+</header>
+
+<main class="pt-32 pb-24 max-w-7xl mx-auto px-4">
+    <h1 class="text-5xl font-heading font-bold text-secondary-blue text-center mb-16">Our <span class="text-primary-green">Legacy</span> in Action</h1>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]">
+        <div class="md:col-span-2 md:row-span-2 rounded-2xl overflow-hidden relative group">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=2072&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Project 1">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-8">
+                <div>
+                    <h3 class="text-white text-2xl font-bold">Bhadla Solar Park Extension</h3>
+                    <p class="text-gray-300">250MW Utility Scale</p>
+                </div>
+            </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden relative group">
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Project 2">
+             <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">
+                <div>
+                    <h3 class="text-white text-xl font-bold">Kutch Wind Farm</h3>
+                    <p class="text-gray-300">50MW EPC</p>
+                </div>
+            </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden relative group">
+            <img src="https://images.unsplash.com/photo-1545229765-30fa6bc502f1?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Project 3">
+             <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">
+                <div>
+                    <h3 class="text-white text-xl font-bold">AutoHub Rooftop</h3>
+                    <p class="text-gray-300">5MW C&I</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Additional Sections -->
+    <div class="mt-24 space-y-24">
+        <!-- Portfolio -->
+        <section>
+            <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-8 border-b-2 border-primary-green pb-2 inline-block">Portfolio</h2>
+            <p class="text-lg text-slate-600 leading-relaxed max-w-4xl">Our extensive portfolio spans across multiple sectors, showcasing our capability to execute diverse renewable energy projects. From massive ground-mounted solar farms that power entire districts to innovative commercial rooftops that drive corporate sustainability, our projects stand as a testament to our engineering excellence and commitment to a greener future.</p>
+        </section>
+
+        <!-- Trusted By -->
+        <section>
+            <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-8 border-b-2 border-primary-green pb-2 inline-block">Trusted By</h2>
+            <p class="text-lg text-slate-600 leading-relaxed max-w-4xl mb-8">We are the preferred EPC partner for some of India's most prestigious public and private sector organizations. Our clients trust us for our transparent processes, unyielding quality standards, and consistent on-time delivery.</p>
+            <div class="flex flex-wrap gap-8 items-center opacity-60">
+                <!-- Placeholders for trusted logos -->
+                <div class="text-2xl font-bold font-heading text-slate-400">MNRE</div>
+                <div class="text-2xl font-bold font-heading text-slate-400">SECI</div>
+                <div class="text-2xl font-bold font-heading text-slate-400">NTPC</div>
+                <div class="text-2xl font-bold font-heading text-slate-400">TATA Power</div>
+                <div class="text-2xl font-bold font-heading text-slate-400">Reliance</div>
+            </div>
+        </section>
+
+        <!-- PAN India Projects -->
+        <section>
+            <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-8 border-b-2 border-primary-green pb-2 inline-block">PAN India Projects</h2>
+            <p class="text-lg text-slate-600 leading-relaxed max-w-4xl">Our operational footprint covers the length and breadth of India. From the sun-drenched deserts of Rajasthan and Gujarat to the high-wind zones of Tamil Nadu and Maharashtra, our logistics, manpower, and engineering capabilities ensure flawless execution regardless of geographical or climatic challenges.</p>
+        </section>
+    </div>
+</main>
+</body>
+</html>

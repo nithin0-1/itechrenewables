@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | iTech Solars</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary-green': '#115e59',
+              'secondary-blue': '#0f172a',
+              'accent-green': '#10b981',
+              'background-light': '#f8fafc',
+              'surface-dark': '#020617',
+              'text-primary': '#1e293b',
+              'text-muted': '#64748b'
+            },
+            fontFamily: {
+              heading: ['Syne', 'sans-serif'],
+              body: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+</head>
+<body class="antialiased bg-background-light">
+
+<!-- Header (Simplified for brevity in boilerplate, matches index) -->
+<header class="fixed w-full top-0 z-50 bg-secondary-blue/90 backdrop-blur-md shadow-md transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <div class="flex-shrink-0 flex items-center">
+                <a href="index.html" class="flex items-center">
+                    <img src="images/logo.png" alt="I Tech Renewables" class="h-12 w-auto">
+                </a>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-white hover:text-accent-green font-medium transition-colors">Home</a>
+                <a href="about.html" class="text-accent-green font-medium transition-colors">About</a>
+                <a href="services.html" class="text-white hover:text-accent-green font-medium transition-colors">Services</a>
+                <a href="products.html" class="text-white hover:text-accent-green font-medium transition-colors">Products</a>
+                <a href="projects_and_gallery.html" class="text-white hover:text-accent-green font-medium transition-colors">Projects</a>
+                <a href="sustainability.html" class="text-white hover:text-accent-green font-medium transition-colors">Sustainability</a>
+            </nav>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="contact.html" class="bg-primary-green text-white px-6 py-2 rounded-full font-medium hover:bg-white hover:text-primary-green transition-colors magnetic">Get Free Quote</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="pt-20">
+    <!-- Hero Banner -->
+    <section class="relative py-32 bg-surface-dark overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover opacity-30 parallax-bg" alt="Corporate Building">
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 text-center reveal-up">
+            <h1 class="text-5xl md:text-7xl font-heading font-bold text-white mb-6">A Legacy of <br/><span class="text-accent-green italic">Engineering Excellence</span></h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">Driving the global transition to sustainable energy with uncompromising standards.</p>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 stagger-container">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div class="stagger-item">
+                    <h2 class="text-sm uppercase tracking-widest text-primary-green font-bold mb-4">Our Mission</h2>
+                    <h3 class="font-heading text-4xl text-secondary-blue font-bold leading-tight mb-6">Empowering industries with clean, reliable, and cost-effective solar energy.</h3>
+                    <p class="text-text-muted text-lg leading-relaxed">We strive to deliver world-class EPC services, integrating cutting-edge technology and engineering prowess to maximize ROI while preserving the planet for future generations.</p>
+                </div>
+                <div class="stagger-item">
+                    <h2 class="text-sm uppercase tracking-widest text-primary-green font-bold mb-4">Our Vision</h2>
+                    <h3 class="font-heading text-4xl text-secondary-blue font-bold leading-tight mb-6">To be the undisputed leader in India's renewable energy sector.</h3>
+                    <p class="text-text-muted text-lg leading-relaxed">Pioneering a sustainable future where businesses and communities thrive on 100% renewable power, achieved through relentless innovation and absolute integrity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership -->
+    <section class="py-24 bg-background-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal-up">
+                <h2 class="font-heading text-4xl md:text-5xl text-secondary-blue font-bold">Leadership Team</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 stagger-container">
+                <!-- Leader 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow stagger-item">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=2574&auto=format&fit=crop" alt="CEO" class="w-full h-80 object-cover grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="p-8">
+                        <h4 class="font-heading text-2xl font-bold text-secondary-blue">Rajiv Sharma</h4>
+                        <p class="text-primary-green font-medium mb-4">Founder & CEO</p>
+                        <p class="text-text-muted">Visionary leader with 30 years of experience in conventional and renewable energy sectors.</p>
+                    </div>
+                </div>
+                <!-- Leader 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow stagger-item">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2576&auto=format&fit=crop" alt="COO" class="w-full h-80 object-cover grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="p-8">
+                        <h4 class="font-heading text-2xl font-bold text-secondary-blue">Priya Patel</h4>
+                        <p class="text-primary-green font-medium mb-4">Chief Operating Officer</p>
+                        <p class="text-text-muted">Expert in EPC project management, ensuring seamless execution across all terrains.</p>
+                    </div>
+                </div>
+                <!-- Leader 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow stagger-item">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=2574&auto=format&fit=crop" alt="CTO" class="w-full h-80 object-cover grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="p-8">
+                        <h4 class="font-heading text-2xl font-bold text-secondary-blue">Anil Desai</h4>
+                        <p class="text-primary-green font-medium mb-4">Chief Technology Officer</p>
+                        <p class="text-text-muted">Spearheading technological advancements in grid integration and module efficiency.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer Placeholder -->
+<footer class="bg-secondary-blue text-white pt-20 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-text-muted">
+        &copy; 2024 iTech Solars. All rights reserved.
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/gsap-animations.js"></script>
+</body>
+</html>
