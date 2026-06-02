@@ -1,106 +1,256 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services | iTech Solars</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              'primary-green': '#115e59',
-              'secondary-blue': '#0f172a',
-              'accent-green': '#10b981',
-              'background-light': '#f8fafc',
-              'surface-dark': '#020617',
-              'text-primary': '#1e293b',
-              'text-muted': '#64748b'
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#115e59',
+                        'secondary-blue': '#0f172a',
+                        'accent-green': '#10b981',
+                        'background-light': '#f8fafc',
+                        'surface-dark': '#020617',
+                        'text-primary': '#1e293b',
+                        'text-muted': '#64748b'
+                    }
+                }
             }
-          }
         }
-      }
     </script>
     <link rel="stylesheet" href="css/style.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
 </head>
+
 <body class="antialiased bg-background-light">
 
-<header class="fixed w-full top-0 z-50 bg-secondary-blue/90 backdrop-blur-md shadow-md transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
-        <a href="index.html" class="flex items-center">
-            <img src="images/logo.png" alt="I Tech Renewables" class="h-12 w-auto">
-        </a>
-        <nav class="hidden md:flex space-x-8">
-            <a href="index.html" class="text-white hover:text-accent-green font-medium">Home</a>
-            <a href="services.html" class="text-accent-green font-medium">Services</a>
-            <a href="products.html" class="text-white hover:text-accent-green font-medium">Products</a>
-            <a href="projects_and_gallery.html" class="text-white hover:text-accent-green font-medium">Projects</a>
-            <a href="contact.html" class="bg-primary-green text-white px-6 py-2 rounded-full font-medium hover:bg-white hover:text-primary-green">Get Free Quote</a>
-        </nav>
-    </div>
-</header>
-
-<main class="pt-20">
-    <section class="py-24 bg-surface-dark text-white text-center">
-        <h1 class="text-5xl md:text-7xl font-heading font-bold mb-6 reveal-up">Core <span class="text-accent-green italic">Services</span></h1>
-        <p class="text-xl text-gray-300 max-w-2xl mx-auto reveal-up">End-to-end engineering, procurement, and construction solutions.</p>
-    </section>
-
-    <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col lg:flex-row gap-16 relative">
-            <!-- Sticky Nav -->
-            <div class="hidden lg:block w-1/4 relative">
-                <div class="sticky top-32 space-y-4 border-l-2 border-slate-200 pl-6 py-4">
-                    <a href="#rooftop" class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Solar Rooftop Installation</a>
-                    <a href="#water-pumps" class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Solar Water Pump Solutions</a>
-                    <a href="#infrastructure" class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Infrastructure & Manpower</a>
-                    <a href="#transmission" class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Power Transmission & Distribution</a>
-                    <a href="#ci-solutions" class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Commercial & Industrial Solar</a>
-                    <a href="#regulatory" class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Regulatory Affairs & Compliance</a>
-                </div>
-            </div>
-
-            <!-- Content Blocks -->
-            <div class="w-full lg:w-3/4 space-y-32">
-                <div id="rooftop" class="reveal-up scroll-mt-32">
-                    <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Industrial, Commercial & Residential Solar Rooftop Installation in India</h2>
-                    <p class="text-text-muted text-lg leading-relaxed mb-4">Whether you own a home, run a factory, or manage a commercial establishment, Our Company provides customised solar rooftop solutions that reduce your electricity bills, enhance your energy independence, and deliver a measurable return on investment within 3–5 years.</p>
-                </div>
-                
-                <div id="water-pumps" class="reveal-up scroll-mt-32">
-                    <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Solar Water Pump Solutions & Installation in India</h2>
-                    <p class="text-text-muted text-lg leading-relaxed mb-4">Our Company provides end-to-end solar water pump solutions for agriculture, horticulture, aquaculture, and rural community water supply — enabling farmers and communities to access reliable, free energy from the sun to meet their water needs year-round.</p>
-                </div>
-
-                <div id="infrastructure" class="reveal-up scroll-mt-32">
-                    <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Infrastructure & Manpower Services in India – EPC Manpower Assignment & Windmill Solutions</h2>
-                    <p class="text-text-muted text-lg leading-relaxed mb-4">Our Company's Infrastructure & Manpower division provides specialised EPC workforce solutions for renewable energy and power sector projects across India. Our certified, skilled, and experienced teams are deployed at wind farms, solar plants, and power infrastructure projects for construction, commissioning, and operations.</p>
-                </div>
-                
-                <div id="transmission" class="reveal-up scroll-mt-32">
-                    <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Power Transmission & Distribution Projects in India – EPC Services & Solutions</h2>
-                    <p class="text-text-muted text-lg leading-relaxed mb-4">Our Company delivers complete EPC services for power transmission and distribution (T&D) infrastructure — from high-tension overhead lines and underground cables to substations and grid connectivity for renewable energy plants. Our T&D teams ensure seamless power evacuation and reliable grid integration.</p>
-                </div>
-                
-                <div id="ci-solutions" class="reveal-up scroll-mt-32">
-                    <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Commercial & Industrial Solar Solutions in India – Installation & EPC Services</h2>
-                    <img src="images/commercial-rooftop.jpg" class="w-full h-80 object-cover rounded-2xl mb-8 shadow-lg" alt="Commercial Rooftop">
-                    <p class="text-text-muted text-lg leading-relaxed mb-4">Our Company specialises in large-scale commercial and industrial (C&I) solar solutions designed to deliver significant electricity cost reductions, accelerated depreciation benefits, and measurable ESG impact for Indian businesses of all sizes.</p>
-                </div>
-                
-                <div id="regulatory" class="reveal-up scroll-mt-32">
-                    <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Renewable Energy Regulatory Affairs & Compliance Services in India</h2>
-                    <p class="text-text-muted text-lg leading-relaxed mb-4">Navigating India's complex renewable energy regulatory landscape requires deep expertise in central and state policies, DISCOM procedures, and compliance frameworks. Our Company's dedicated Regulatory Affairs team handles all approvals, liaisoning, and compliance requirements for your solar or wind project — end to end.</p>
-                </div>
-            </div>
+    <header
+        class="fixed w-full top-0 z-50 bg-secondary-blue/ fixed w-full top-0 z-50 glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center">
+                <img src="images/logo.png" alt="I Tech Renewables" class="h-12 w-auto">
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-primary-green font-medium transition-colors">Home</a>
+                <a href="about.html"
+                    class="text-text-primary hover:text-primary-green font-medium transition-colors">About</a>
+                <a href="brochur.html"
+                    class="text-text-primary hover:text-primary-green font-medium transition-colors">brochur</a>
+                <a href="services.html"
+                    class="text-text-primary hover:text-primary-green font-medium transition-colors">Services</a>
+                <a href="products.html"
+                    class="text-text-primary hover:text-primary-green font-medium transition-colors">Products</a>
+                <a href="projects_and_gallery.html"
+                    class="text-text-primary hover:text-primary-green font-medium transition-colors">Projects</a>
+                <a href="sustainability.html"
+                    class="text-text-primary hover:text-primary-green font-medium transition-colors">Sustainability</a>
+            </nav>
         </div>
-    </section>
-</main>
-<script src="js/main.js"></script>
-<script src="js/gsap-animations.js"></script>
+    </header>
+
+    <main class="pt-20">
+        <section class="py-24 bg-surface-dark text-white text-center">
+            <h1 class="text-5xl md:text-7xl font-heading font-bold mb-6 reveal-up">Core <span
+                    class="text-accent-green italic">Services</span></h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto reveal-up">End-to-end engineering, procurement, and
+                construction solutions.</p>
+        </section>
+
+        <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-16 relative">
+                <!-- Sticky Nav -->
+                <div class="hidden lg:block w-1/4 relative">
+                    <div class="sticky top-32 space-y-4 border-l-2 border-slate-200 pl-6 py-4">
+                        <a href="#rooftop"
+                            class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Solar
+                            Rooftop Installation</a>
+                        <a href="#water-pumps"
+                            class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Solar
+                            Water Pump Solutions</a>
+                        <a href="#infrastructure"
+                            class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Infrastructure
+                            & Manpower</a>
+                        <a href="#transmission"
+                            class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Power
+                            Transmission & Distribution</a>
+                        <a href="#ci-solutions"
+                            class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Commercial
+                            & Industrial Solar</a>
+                        <a href="#regulatory"
+                            class="block text-lg font-medium text-text-primary hover:text-primary-green transition-colors">Regulatory
+                            Affairs & Compliance</a>
+                    </div>
+                </div>
+
+                <!-- Content Blocks -->
+                <div class="w-full lg:w-3/4 space-y-32">
+                    <div id="rooftop" class="reveal-up scroll-mt-32">
+                        <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Wind Farms Engineering,
+                            Procurement & Construction (EPC) Services in India</h2>
+                        <p class="text-text-muted text-lg leading-relaxed mb-4">Wind Energy Solutions & Wind Farm EPC
+                            Services in India
+                            Itech renewables provides end-to-end wind energy solutions for utility-scale and commercial
+                            wind power projects across India. As a trusted Wind Farms EPC provider, we specialize in
+                            wind power plants and project development, delivering technically sound, cost-effective, and
+                            sustainable renewable energy infrastructure.
+
+                            With proven experience in executing complex wind energy projects, we support developers,
+                            industries, and investors with reliable wind power solutions that meet performance, safety,
+                            and regulatory standards.
+
+                            Technical Capabilities
+                            As a trusted Wind Farms EPC provider, delivers comprehensive wind energy solutions through a
+                            structured Engineering, Procurement, and Construction (EPC) approach. Our technical
+                            capabilities are designed to support end-to-end wind power projects, ensuring efficiency,
+                            regulatory compliance, and long-term performance.</p>
+                    </div>
+                    <div class="w-full lg:w-3/4 space-y-32">
+                        <div id="rooftop" class="reveal-up scroll-mt-32">
+                            <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Core Highlights:
+                                <p class="text-text-muted text-lg leading-relaxed mb-4">Site Assessment:
+                                    Comprehensive site evaluation, wind data analysis, land feasibility, and
+                                    infrastructure readiness assessment to ensure high-performing wind energy
+                                    projects.
+
+                                    Technical Expertise:
+                                    Specialized engineering and execution expertise that strengthens developer
+                                    capabilities across planning, design, and construction of wind power projects.
+
+                                    Due
+                                    Diligence:
+                                    Technical, commercial, and regulatory due diligence support for acquisitions,
+                                    investments, and partnerships in wind power development.</p>
+                        </div>
+
+                        <div id="water-pumps" class="reveal-up scroll-mt-32">
+                            <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Engineering,
+                                Procurement & Construction (EPC) Solar farms</h2>
+                            <p class="text-text-muted text-lg leading-relaxed mb-4">itech renewables is a trusted Solar
+                                EPC Company in India, delivering end-to-end solar energy solutions for utility-scale and
+                                commercial solar farms. As an experienced Solar power plant EPC contractor in India, we
+                                support every stage of solar energy development — from feasibility and engineering to
+                                construction, commissioning, and grid integration.
+
+                                Our EPC expertise enables businesses, developers, and institutions to deploy reliable,
+                                high-performance solar assets that ensure long-term energy savings and sustainability.
+
+                                Technical Capabilities
+                                As a full-service solar installation company, provides structured EPC execution aligned
+                                with industry standards and regulatory frameworks.
+
+                                Identifying optimal site locations
+                                Negotiating sale or lease agreements
+                                Managing environmental permitting
+                                Securing all construction and operational permits
+                                Overseeing grid interconnection
+                                Facilitating power purchase agreements (PPAs)
+                            </p>
+                        </div>
+                        <div id="water-pumps" class="reveal-up scroll-mt-32">
+                            <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">core highlights:</h2>
+                            <p class="text-text-muted text-lg leading-relaxed mb-4">Site Planning:
+                                Selecting and securing the best locations for solar installations.
+                                Regulatory Assistance:
+                                Handling permits, licenses, and compliance requirements.
+                                Project Advisory:
+                                Offering technical expertise and support throughout project development.
+                            </p>
+
+                            <div id="infrastructure" class="reveal-up scroll-mt-32">
+                                <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Industrial,
+                                    Commercial & Residential Solar Rooftop Installation in India</h2>
+                                <p class="text-text-muted text-lg leading-relaxed mb-4">Rooftop solar has become one of
+                                    the most reliable and cost-effective renewable energy solutions for industries,
+                                    commercial establishments, and homes in India.itech renewables specializes in
+                                    industrial solar rooftop systems, commercial rooftop solar installations, and
+                                    residential rooftop solar solutions, delivering long-term energy savings with
+                                    minimal maintenance.
+
+                                    With strong expertise in solar rooftop installation in Chennai and across India, we
+                                    design systems that maximize roof space utilization, ensure regulatory compliance,
+                                    and deliver consistent power generation for decades.</p>
+                            </div>
+                            <div id="infrastructure" class="reveal-up scroll-mt-32">
+                                <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">core highlight:
+                                </h2>
+                                <p class="text-text-muted text-lg leading-relaxed mb-4">Industrial Solar Rooftop
+                                    Efficiency:
+                                    Maximize energy generation from unused industrial and commercial roof space with
+                                    optimized panel placement and advanced system design.Customized Rooftop Solar
+                                    Solutions:
+                                    On-grid, off-grid, and hybrid rooftop solar systems designed for factories, offices,
+                                    and residential buildings across India.End-to-End Solar Installation Support:
+                                    Complete engineering, procurement, installation, approvals, and commissioning by a
+                                    trusted solar rooftop company.</p>
+                            </div>
+
+                            <div id="transmission" class="reveal-up scroll-mt-32">
+                                <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Solar Water Pump
+                                    Solutions & Installation in India</h2>
+                                <p class="text-text-muted text-lg leading-relaxed mb-4">Solar water pumps are one of the
+                                    most efficient and sustainable solutions for agricultural water supply and
+                                    irrigation needs across India. itech renewables provides comprehensive Solar Water
+                                    Pump Solutions in India, including design, procurement, installation, and
+                                    maintenance. As a trusted Solar Pump Installation Company in India, we support
+                                    farmers, agribusinesses, and rural projects with reliable, cost-effective solar
+                                    pumping systems tailored to specific site requirements.</p>
+                            </div>
+                            <div id="transmission" class="reveal-up scroll-mt-32">
+                                <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">core highlights:
+                                </h2>
+                                <p class="text-text-muted text-lg leading-relaxed mb-4">High-Performance Solar Pump
+                                    Systems:
+                                    On-grid, off-grid, and hybrid solutions tailored to site needs.Customized Irrigation
+                                    Solutions:
+                                    Designed for farms, agricultural land, borewells, and open wells across
+                                    India.Installation & Maintenance :
+                                    Complete Solar Pump Maintenance & Installation India services for long-term system
+                                    reliability.
+                            </div>
+                        </div>
+
+
+                        <div id="ci-solutions" class="reveal-up scroll-mt-32">
+                            <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Infrastructure &
+                                Manpower Services in India – EPC Manpower Assignment & Windmill Solutions</h2>
+                            <img src="images/commercial-rooftop.jpg"
+                                class="w-full h-80 object-cover rounded-2xl mb-8 shadow-lg" alt="Commercial Rooftop">
+                            <p class="text-text-muted text-lg leading-relaxed mb-4">Our Company specialises in
+                                large-scale
+                                commercial and industrial (C&I) solar solutions designed to deliver significant
+                                electricity
+                                cost reductions, accelerated depreciation benefits, and measurable ESG impact for
+                                Indian
+                                businesses of all sizes.</p>
+                        </div>
+
+                        <div id="regulatory" class="reveal-up scroll-mt-32">
+                            <h2 class="text-4xl font-heading font-bold text-secondary-blue mb-6">Renewable Energy
+                                Regulatory
+                                Affairs & Compliance Services in India</h2>
+                            <p class="text-text-muted text-lg leading-relaxed mb-4">Navigating India's complex
+                                renewable
+                                energy regulatory landscape requires deep expertise in central and state policies,
+                                DISCOM
+                                procedures, and compliance frameworks. Our Company's dedicated Regulatory Affairs
+                                team
+                                handles all approvals, liaisoning, and compliance requirements for your solar or
+                                wind
+                                project — end to end.</p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/gsap-animations.js"></script>
 </body>
+
 </html>
